@@ -1,0 +1,24 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+myenv/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyCharm configuration
+.idea/
+
+# macOS files
+.DS_Store
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
